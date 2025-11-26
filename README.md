@@ -57,7 +57,7 @@ Red Team style notes
 
 ##  Repository Contents
 
-
+```
 /penetration-team
 │── exploits/
 │── evidence/
@@ -65,7 +65,7 @@ Red Team style notes
 │── attack-strategy.md
 │── recommendations.md
 │── README.md
-
+```
 
 ---
 
